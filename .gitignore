@@ -1,0 +1,11 @@
+# Local env files (keep .env.example tracked)
+.env
+*.local.env
+
+# Build output
+/bin/
+/out/
+server
+
+# OS / editor cruft
+.DS_Store
